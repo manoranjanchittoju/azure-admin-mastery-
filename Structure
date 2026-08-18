@@ -1,0 +1,110 @@
+azure-admin-mastery/
+│
+├── 00-roadmap/
+│   ├── roadmap.md
+│   ├── progress.md
+│   ├── skills-matrix.md
+│   └── weekly-goals.md
+│
+├── 01-foundations/
+│   ├── networking/
+│   ├── linux/
+│   ├── windows/
+│   ├── powershell/
+│   └── git/
+│
+├── 02-azure-core/
+│   ├── subscriptions/
+│   ├── resource-groups/
+│   ├── arm/
+│   ├── azure-cli/
+│   └── powershell/
+│
+├── 03-identity/
+│   ├── entra-id/
+│   ├── rbac/
+│   ├── managed-identities/
+│   └── conditional-access/
+│
+├── 04-governance/
+│   ├── azure-policy/
+│   ├── management-groups/
+│   ├── resource-locks/
+│   └── tagging/
+│
+├── 05-networking/
+│   ├── vnet/
+│   ├── subnet/
+│   ├── nsg/
+│   ├── routing/
+│   ├── peering/
+│   ├── private-endpoint/
+│   ├── private-dns/
+│   ├── vpn/
+│   ├── firewall/
+│   └── load-balancing/
+│
+├── 06-compute/
+│   ├── vm/
+│   ├── vmss/
+│   ├── availability/
+│   ├── disks/
+│   └── patching/
+│
+├── 07-storage/
+│   ├── blob/
+│   ├── files/
+│   ├── lifecycle/
+│   └── storage-security/
+│
+├── 08-monitoring/
+│   ├── azure-monitor/
+│   ├── log-analytics/
+│   ├── kql/
+│   ├── alerts/
+│   └── network-watcher/
+│
+├── 09-security/
+│   ├── key-vault/
+│   ├── defender/
+│   ├── firewall/
+│   └── security-baseline/
+│
+├── 10-backup-dr/
+│   ├── azure-backup/
+│   ├── site-recovery/
+│   └── dr-drills/
+│
+├── 11-iac/
+│   ├── bicep/
+│   └── terraform/
+│
+├── 12-devops/
+│   ├── github-actions/
+│   ├── azure-devops/
+│   └── pipelines/
+│
+├── 13-automation/
+│   ├── powershell/
+│   ├── azure-cli/
+│   └── runbooks/
+│
+├── 14-cost/
+│   ├── budgets/
+│   ├── optimization/
+│   └── cost-incidents/
+│
+├── 15-scenarios/
+│   ├── networking/
+│   ├── compute/
+│   ├── identity/
+│   ├── storage/
+│   ├── monitoring/
+│   └── security/
+│
+├── 16-projects/
+│   ├── project-01/
+│   ├── project-02/
+│   └── enterprise-platform/
+│
+└── README.md
